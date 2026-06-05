@@ -1,0 +1,172 @@
+<<<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favorite Hobby</title>
+    <style>
+        /* Base Styles & Cool Chess Background */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1e1e1e;
+            /* Subtle checkerboard pattern using CSS gradients */
+            background-image: 
+                linear-gradient(45deg, #252525 25%, transparent 25%), 
+                linear-gradient(-45deg, #252525 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, #252525 75%), 
+                linear-gradient(-45deg, transparent 75%, #252525 75%);
+            background-size: 60px 60px;
+            background-position: 0 0, 0 30px, 30px -30px, -30px 0px;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Glassmorphism Container to make text readable over the background */
+        .container {
+            max-width: 600px;
+            background: rgba(30, 30, 30, 0.75);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+
+        /* Logo Styling */
+        .logo-container {
+            margin-bottom: 15px;
+        }
+        
+        .logo-icon {
+            fill: none;
+            stroke: #cfb53b;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* Typography styling */
+        h1 {
+            color: #ffffff;
+            font-size: 2.5rem;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #cfb53b; /* Cool gold accent */
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            color: #cfb53b;
+            font-size: 1.5rem;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #b0b0b0;
+            font-size: 1.1rem;
+            text-align: left;
+        }
+
+        /* List Styling */
+        ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: left;
+        }
+
+        ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 1.05rem;
+        }
+
+        ul li::before {
+            content: "♞ "; /* Cool knight chess piece bullet point */
+            color: #cfb53b;
+            margin-right: 10px;
+        }
+
+        /* Image Styling */
+        img {
+            display: block;
+            margin: 30px auto;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            border: 2px solid #cfb53b;
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Button-like Link styling */
+        .cta-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        a {
+            color: #1e1e1e;
+            background-color: #cfb53b;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            display: inline-block;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        a:hover {
+            background-color: #e5c643;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-container">
+            <svg class="logo-icon" width="60" height="60" viewBox="0 0 24 24">
+                <path d="M4 20h16v2H4z" fill="#cfb53b" />
+                <path d="M5 17h14v3H5z" />
+                <path d="M6 17l1.5-9h9l1.5 9z" />
+                <path d="M7.5 8L6 5h3l1.5 3h3l1.5-3h3l-1.5 3" />
+                <path d="M12 2v4M10 3.5h4" />
+            </svg>
+        </div>
+
+        <h1>My Favorite Hobby: Playing Chess</h1>
+
+        <p>
+            My favorite hobby is playing chess. Chess helps me improve my
+            critical thinking, concentration, and problem-solving skills.
+            I enjoy learning new strategies and competing with other players.
+        </p>
+
+        <h2>Why I Like Chess</h2>
+        <ul>
+            <li>Improves thinking skills</li>
+            <li>Enhances concentration</li>
+            <li>Fun and challenging</li>
+        </ul>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Chess_board_opening_staunton.jpg/640px-Chess_board_opening_staunton.jpg"
+             alt="Chess Board"
+             width="300">
+
+        <p class="cta-link">
+            Visit
+            <a href="https://www.chess.com" target="_blank">Chess.com</a>
+            to play chess online.
+        </p>
+    </div>
+
+</body>
+</html>
